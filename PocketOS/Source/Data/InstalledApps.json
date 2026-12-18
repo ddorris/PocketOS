@@ -5,7 +5,7 @@
 		"name": "Solitaire",
 		"description": "A classic card game",
 		"entry": "./Source/Apps/App1.js",
-		"icon": "./PocketOS/Assets/Icons/App1.svg",
+		"icon": "./PocketOS/Assets/Icons/App1.png",
 		"model": "./Source/Models/Solitaire.js",
 		"bundle": {
 			"spriteSheets": [
@@ -30,7 +30,7 @@
 		"name": "Sudoku",
 		"description": "A number puzzle game",
 		"entry": "./Source/Apps/App2.js",
-		"icon": "./PocketOS/Assets/Icons/App2.svg",
+		"icon": "./PocketOS/Assets/Icons/App2.png",
 		"model": "./Source/Models/Sudoku.js",
 		"bundle": {
 			"fonts": [
@@ -47,7 +47,7 @@
 		"name": "Match Tiles",
 		"description": "A tile-matching game with stacked boards and multiple tile sets",
 		"entry": "./Source/Apps/App3.js",
-		"icon": "./PocketOS/Assets/Icons/App3.svg",
+		"icon": "./PocketOS/Assets/Icons/App3.png",
 		"model": "./Source/Models/MatchTiles.js",
 		"bundle": {
 			"spriteSheets": [
@@ -87,7 +87,7 @@
 		"name": "Hex Tiles",
 		"description": "A hexagonal tile puzzle game",
 		"entry": "./Source/Apps/App4.js",
-		"icon": "./PocketOS/Assets/Icons/App4.svg",
+		"icon": "./PocketOS/Assets/Icons/App4.png",
 		"model": "./Source/Models/HexTiles.js",
 		"bundle": {}
 	},
@@ -97,7 +97,7 @@
 		"name": "Guess Words",
 		"description": "A word guessing game",
 		"entry": "./Source/Apps/App5.js",
-		"icon": "./PocketOS/Assets/Icons/App5.svg",
+		"icon": "./PocketOS/Assets/Icons/App5.png",
 		"model": "./Source/Models/GuessWords.js",
 		"bundle": {
 			"wordLists": {
